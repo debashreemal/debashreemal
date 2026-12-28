@@ -121,7 +121,10 @@ A fast, minimal URL shortener built from scratch to deployment - full-stack JS w
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=debashreemal&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=debashreemal&theme=github_dark" height="195" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=debashreemal&theme=github_dark" height="195" alt="Top Languages by Commit" />
+<br/>
+<img src="https://streak-stats.demolab.com/?user=debashreemal&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=58A6FF&currStreakLabel=F0F6FC&sideLabels=C9D1D9&dates=8B949E&border_radius=5" alt="GitHub Streak" />
 
 </div>
 
