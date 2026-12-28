@@ -1,6 +1,6 @@
 <div align="center">
   
-![Banner](https://raw.githubusercontent.com/Dovieee30/Dovieee30/main/banner%20(1).png)
+![Banner](https://raw.githubusercontent.com/debashreemal/debashreemal/main/banner%20(1).png)
 <br/>
 <div align="center">
 </div>
@@ -60,7 +60,7 @@ Looks like a food app. Works like a safety net. AI detects distress and auto-ale
 ![Twilio](https://img.shields.io/badge/Twilio-0d1117?style=flat-square&logo=twilio&logoColor=white)
 <br/><br/>
 [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://zwiggy-app.vercel.app)
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Dovieee30/Zwiggy)
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/debashreemal/Zwiggy)
 
 </td>
 <td align="center" valign="top" width="48%" style="border: 1px solid #30363d; border-radius: 12px; padding: 28px 28px; background-color: #0d1117;">
@@ -103,7 +103,7 @@ A fast, minimal URL shortener built from scratch to deployment - full-stack JS w
 ![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white)
 <br/><br/>
 [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://quirklink.vercel.app)
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Dovieee30/QuirkLink)
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/debashreemal/QuirkLink)
 
 </td>
 </td>
@@ -118,7 +118,7 @@ A fast, minimal URL shortener built from scratch to deployment - full-stack JS w
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Dovieee30&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=debashreemal&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -127,7 +127,7 @@ A fast, minimal URL shortener built from scratch to deployment - full-stack JS w
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Dovieee30/Dovieee30/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/debashreemal/debashreemal/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 
 </div>
 
