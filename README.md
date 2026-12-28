@@ -12,35 +12,38 @@
 
 ## TECH STACK
 <div align="center">
-
-<table border="0" cellspacing="0" cellpadding="12">
-<tr>
-<td align="center" style="border:1px solid #30363d; border-radius:8px; padding:16px; width:33%">
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,js,ts&perline=3&theme=dark" />
-
-</td>
-<td width="16"></td>
-<td align="center" valign="top" style="border:1px solid #30363d; border-radius:8px; padding:16px; width:33%">
-
-**BACKEND**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,supabase,postgresql,mongodb&perline=3&theme=dark" />
-
-</td>
-<td width="16"></td>
-<td align="center" valign="top" style="border:1px solid #30363d; border-radius:8px; padding:16px; width:33%">
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=androidstudio,git,vercel&perline=3&theme=dark" />
-
-</td>
-</tr>
-</table> 
-
+<table>
+  <tr>
+    <td align="center" width="130"><strong>FRONTEND</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>BACKEND</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-0d1117?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express" />
+      <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+      <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>TOOLS</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+      <img src="https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Android_Studio-0d1117?style=for-the-badge&logo=androidstudio&logoColor=3DDC84" alt="Android Studio" />
+    </td>
+  </tr>
+</table>
 </div>
 
 <br/>
