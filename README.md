@@ -1,22 +1,25 @@
 <div align="center">
-  
+
 ![Banner](https://raw.githubusercontent.com/debashreemal/debashreemal/main/banner%20(1).png)
-<br/>
-<div align="center">
+
+<p><strong>Full-Stack &amp; Mobile Developer</strong> · Building AI-powered web apps, offline-first mobile SDKs, and clean developer tools</p>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://debashreemal.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/debashree-mal)
+[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:debashreee87@gmail.com)
+
 </div>
-</div>
+
 <br/>
-
-
-
 
 ## TECH STACK
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="130"><strong>FRONTEND</strong></td>
+    <td align="center" width="150"><strong>FRONTEND</strong></td>
     <td align="left">
       <img src="https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
       <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
       <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
@@ -33,14 +36,19 @@
       <img src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
       <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Neo4j-0d1117?style=for-the-badge&logo=neo4j&logoColor=4581C3" alt="Neo4j" />
+      <img src="https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=0F80CC" alt="SQLite" />
     </td>
   </tr>
   <tr>
-    <td align="center"><strong>TOOLS</strong></td>
+    <td align="center"><strong>MOBILE &amp; TOOLS</strong></td>
     <td align="left">
+      <img src="https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+      <img src="https://img.shields.io/badge/Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Android_Studio-0d1117?style=for-the-badge&logo=androidstudio&logoColor=3DDC84" alt="Android Studio" />
       <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
       <img src="https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Android_Studio-0d1117?style=for-the-badge&logo=androidstudio&logoColor=3DDC84" alt="Android Studio" />
+      <img src="https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
     </td>
   </tr>
 </table>
@@ -50,31 +58,31 @@
 
 ## PROJECTS
 <div align="center">
-<table border="0" cellpadding="0" cellspacing="25">
+<table>
 <tr>
-<td align="center" valign="top" width="48%" style="border: 1px solid #30363d; border-radius: 12px; padding: 28px 28px; background-color: #0d1117;">
- 
+<td align="center" valign="top" width="50%">
+
 ### ZWIGGY
 Looks like a food app. Works like a safety net. AI detects distress and auto-alerts trusted contacts. A 3-tap + PIN 5678 activates emergency support - silently, always ready.
 <br/><br/>
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-0d1117?style=flat-square&logo=twilio&logoColor=white)
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=FFFFFF)
+![Twilio](https://img.shields.io/badge/Twilio-0d1117?style=flat-square&logo=twilio&logoColor=F22F46)
 <br/><br/>
 [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://zwiggy-app.vercel.app)
 [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/debashreemal/Zwiggy)
 
 </td>
-<td align="center" valign="top" width="48%" style="border: 1px solid #30363d; border-radius: 12px; padding: 28px 28px; background-color: #0d1117;">
+<td align="center" valign="top" width="50%">
 
 ### <img src="https://raw.githubusercontent.com/piyushyenorkar/FlowMind/main/flowmind/src/assets/favicon.png" width="28" align="absmiddle"/> FLOWMIND
 The PM that never forgets. AI listens to meetings, auto-assigns tasks by skill, and uses a Neo4j knowledge graph to predict bottlenecks before they derail your project.
 <br/><br/>
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-0d1117?style=flat-square&logo=neo4j&logoColor=white)
+![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178C6)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![Neo4j](https://img.shields.io/badge/Neo4j-0d1117?style=flat-square&logo=neo4j&logoColor=4581C3)
 ![Groq](https://img.shields.io/badge/Groq-0d1117?style=flat-square&logoColor=white)
 <br/><br/>
 [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://flowwithmind.vercel.app)
@@ -83,34 +91,33 @@ The PM that never forgets. AI listens to meetings, auto-assigns tasks by skill, 
 </td>
 </tr>
 <tr>
-<td align="center" valign="top" width="48%" style="border: 1px solid #30363d; border-radius: 12px; padding: 28px 28px; background-color: #0d1117;">
+<td align="center" valign="top" width="50%">
 
 ### <img src="https://raw.githubusercontent.com/piyushyenorkar/NHAIFaceID/main/NHAIFaceID/Logo.png" width="28" align="absmiddle"/> NHAIFaceID SDK
 Sub-300ms facial recognition and anti-spoofing SDK that authenticates NHAI field personnel on remote construction sites - fully offline, with zero compromises on security.
 <br/><br/>
-![React Native](https://img.shields.io/badge/React_Native-0d1117?style=flat-square&logo=react&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow_Lite-0d1117?style=flat-square&logo=tensorflow&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=flat-square&logo=sqlite&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=amazonaws&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
+![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=7F52FF)
+![TensorFlow](https://img.shields.io/badge/TensorFlow_Lite-0d1117?style=flat-square&logo=tensorflow&logoColor=FF6F00)
+![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=flat-square&logo=sqlite&logoColor=0F80CC)
+![AWS](https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
 <br/><br/>
 [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/piyushyenorkar/NHAIFaceID)
 
-<td align="center" valign="top" width="48%" style="border: 1px solid #30363d; border-radius: 12px; padding: 28px 28px; background-color: #0d1117;">
+</td>
+<td align="center" valign="top" width="50%">
 
 ### QUIRKLINK
 A fast, minimal URL shortener built from scratch to deployment - full-stack JS with server-side API routes, a NoSQL database, and serverless deployment, no separate backend required.
 <br/><br/>
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=next.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248)
+![Vercel](https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=FFFFFF)
 <br/><br/>
 [![Live](https://img.shields.io/badge/Live-000000?style=flat-square&logo=vercel&logoColor=white)](https://quirklink.vercel.app)
 [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/debashreemal/QuirkLink)
 
 </td>
-</td>
-
 </tr>
 </table>
 </div>
@@ -133,7 +140,11 @@ A fast, minimal URL shortener built from scratch to deployment - full-stack JS w
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/debashreemal/debashreemal/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/debashreemal/debashreemal/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/debashreemal/debashreemal/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/debashreemal/debashreemal/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</picture>
 
 </div>
 
@@ -141,8 +152,11 @@ A fast, minimal URL shortener built from scratch to deployment - full-stack JS w
 
 *Open to freelance · collabs · ambitious ideas*
 
+<br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://debashreemal.vercel.app/)
 [![Let's connect](https://img.shields.io/badge/Let's_talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/debashree-mal)
+[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:debashreee87@gmail.com)
 
 </div>
 
