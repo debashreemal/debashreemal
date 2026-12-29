@@ -2,7 +2,11 @@
 
 ![Banner](https://raw.githubusercontent.com/debashreemal/debashreemal/main/banner%20(1).png)
 
-<p><strong>Full-Stack &amp; Mobile Developer</strong> · Building AI-powered web apps, offline-first mobile SDKs, and clean developer tools</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=17&duration=3500&pause=1800&color=C9D1D9&center=true&vCenter=true&width=720&height=36&lines=Turning+real-world+problems+into+fast%2C+reliable+software;Practical+AI+tools+%C2%B7+Clean+systems+%C2%B7+Zero+to+production" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=17&duration=3500&pause=1800&color=57606A&center=true&vCenter=true&width=720&height=36&lines=Turning+real-world+problems+into+fast%2C+reliable+software;Practical+AI+tools+%C2%B7+Clean+systems+%C2%B7+Zero+to+production" />
+  <img src="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=17&duration=3500&pause=1800&color=C9D1D9&center=true&vCenter=true&width=720&height=36&lines=Turning+real-world+problems+into+fast%2C+reliable+software;Practical+AI+tools+%C2%B7+Clean+systems+%C2%B7+Zero+to+production" alt="Turning real-world problems into fast, reliable software" />
+</picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://debashreemal.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/debashree-mal)
@@ -41,7 +45,7 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><strong>MOBILE &amp; TOOLS</strong></td>
+    <td align="center"><strong>TOOLS &amp; CLOUD</strong></td>
     <td align="left">
       <img src="https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
       <img src="https://img.shields.io/badge/Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
