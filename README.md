@@ -3,9 +3,9 @@
 ![Banner](https://raw.githubusercontent.com/debashreemal/debashreemal/main/banner%20(1).png)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=17&duration=3500&pause=1800&color=C9D1D9&center=true&vCenter=true&multiline=true&width=720&height=60&lines=Turning+real-world+problems+into+fast%2C+reliable+software;Practical+AI+tools+%C2%B7+Clean+systems+%C2%B7+Zero+to+production" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=17&duration=3500&pause=1800&color=57606A&center=true&vCenter=true&multiline=true&width=720&height=60&lines=Turning+real-world+problems+into+fast%2C+reliable+software;Practical+AI+tools+%C2%B7+Clean+systems+%C2%B7+Zero+to+production" />
-  <img src="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=17&duration=3500&pause=1800&color=C9D1D9&center=true&vCenter=true&multiline=true&width=720&height=60&lines=Turning+real-world+problems+into+fast%2C+reliable+software;Practical+AI+tools+%C2%B7+Clean+systems+%C2%B7+Zero+to+production" alt="Turning real-world problems into fast, reliable software" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=17&duration=2200&pause=100&repeat=false&color=C9D1D9&center=true&vCenter=true&multiline=true&width=420&height=60&lines=Turning+real-world+problems+into+fast%2C+reliable+software;Practical+AI+tools+%C2%B7+Clean+systems+%C2%B7+Zero+to+production" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=17&duration=2200&pause=100&repeat=false&color=57606A&center=true&vCenter=true&multiline=true&width=420&height=60&lines=Turning+real-world+problems+into+fast%2C+reliable+software;Practical+AI+tools+%C2%B7+Clean+systems+%C2%B7+Zero+to+production" />
+  <img src="https://readme-typing-svg.demolab.com?font=Lato&weight=400&size=17&duration=2200&pause=100&repeat=false&color=C9D1D9&center=true&vCenter=true&multiline=true&width=420&height=60&lines=Turning+real-world+problems+into+fast%2C+reliable+software;Practical+AI+tools+%C2%B7+Clean+systems+%C2%B7+Zero+to+production" alt="Turning real-world problems into fast, reliable software" />
 </picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://debashreemal.vercel.app/)
