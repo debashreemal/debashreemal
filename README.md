@@ -83,7 +83,7 @@ Looks like a food app. Works like a safety net. AI detects distress and auto-ale
 </td>
 <td align="center" valign="top" width="50%">
 
-### <img src="https://raw.githubusercontent.com/piyushyenorkar/FlowMind/main/flowmind/src/assets/favicon.png" width="28" align="absmiddle"/> FLOWMIND
+### FLOWMIND
 The PM that never forgets. AI listens to meetings, auto-assigns tasks by skill, and uses a Neo4j knowledge graph to predict bottlenecks before they derail your project.
 <br/><br/>
 ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61DAFB)
